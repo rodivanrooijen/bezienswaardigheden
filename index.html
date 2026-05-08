@@ -101,7 +101,8 @@
                 mode: 'dark'
             },
         });
-        const WS = new WebSocket("wss://ycn24bezienswaardigheden.azurewebsites.net/ws");
+        const protocol = window.location.protocol === "https:" ? "wss:" : "ws:";
+        const WS = new WebSocket(`${protocol}//${window.location.host}/ws`);
 
         function App() {
             const [response, setResponse] = React.useState("");
