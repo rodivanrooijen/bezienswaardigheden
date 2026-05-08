@@ -39,6 +39,9 @@ async def get_ai_response(message: str) -> AsyncGenerator[str, None]:
                     "Show a list of events in the city:"
                     "Provide a list of important phone numbers in the city:"
                     "Give tourist tips and advice from the city:"
+                    "Provide financials (expected costs, budget tips):"
+                    "Provide links to maps for key locations:"
+                    "Provide booking information and resources for hotels and activities:"
                     "Provide the output in a nice looking format. the headers should be bold and have a whitespace between them and the content."
                 ),
             },
